@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <!-- Champ Solde -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilSolde"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Solde"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSolde"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- RadioGroup pour le type (COURANT coché par défaut) -->
+    <RadioGroup
+        android:id="@+id/typeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:checkedButton="@id/radioCourant"
+        app:layout_constraintTop_toBottomOf="@id/tilSolde">
+
+        <RadioButton
+            android:id="@+id/radioCourant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="COURANT" />
+
+        <RadioButton
+            android:id="@+id/radioEpargne"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EPARGNE" />
+    </RadioGroup>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
